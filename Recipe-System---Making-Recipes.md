@@ -1,0 +1,12 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Food Truck Recipe System</span></h1><h2><span>How It Works</span></h2><p><span>There are three main assets to understand:</span></p>
+Asset | Purpose
+-- | --
+IngredientData | Defines an ingredient and what it transforms into.
+Recipe | Defines the ingredients needed and the order they go in.
+MenuEntry | Defines the finished food item customers can order.
+
+<p><span>For </span><code><span>BecomeSpawner</span></code><span>, assign a Cooked Output and set the number of Servings. Use </span><code><span>0</span></code><span> for unlimited servings.</span></p><div><hr></div><h2><span>Important Things Not to Forget</span></h2><ul><li><p><span>Ingredients must be added in the correct order.</span></p></li><li><p><span>The Recipe must be assigned to the correct Vessel or Dish.</span></p></li><li><p><span>New assembly Recipes must be added to the Plate/Bowl's </span><code><span>Known Recipes</span></code><span>.</span></p></li><li><p><span>Every MenuEntry must be added to </span><code><span>MenuDatabase → All Entries</span></code><span>.</span></p></li><li><p><span>Add items to </span><code><span>Start Unlocked</span></code><span> if customers should order them immediately.</span></p></li><li><p><strong><span>The MenuEntry's Recipe must be the exact same Recipe assigned to the Plate/Bowl.</span></strong><span> Otherwise, serving the dish will not match the customer's order.</span></p></li></ul><h2><span>Quick Checklist</span></h2><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Create ingredients and prefabs.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Create cooking Recipe (if needed).</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Assign cooking Recipe to Vessel.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Create assembly Recipe.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Assign assembly Recipe to Plate/Bowl.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Create MenuEntry and assign assembly Recipe.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Add MenuEntry to MenuDatabase.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Test making and serving the food.</span></p></div></li></ul><!--EndFragment-->
+</body>
+</html>
