@@ -8,6 +8,8 @@ Oven ding: Sound Effect by <a href="https://pixabay.com/users/freesound_communit
 
 Chopping on cutting board: Sound Effect by <a href="https://pixabay.com/users/danevaer-51012356/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=436104">Dan Evaer</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=436104">Pixabay</a>
 
+Cairopixel Font by GGBotNet: https://www.1001fonts.com/cairopixel-font.html#license
+
 Sizzling frying pan: Sound Effect by <a href="https://pixabay.com/users/voicebosch-30143949/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=201293">Otto</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=201293">Pixabay</a>
 
 Toaster pop: Sound Effect by <a href="https://pixabay.com/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=44904">freesound_community</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=44904">Pixabay</a>
